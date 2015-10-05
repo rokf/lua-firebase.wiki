@@ -12,6 +12,8 @@ If you'd like to get the whole thing just do `firebase:get("",true)`.
 
 You can also **download** stuff to a **JSON** file with `firebase:download("/mushroom","my_file.json")`. `/mushroom` is the path, `my_file.json` is the filename.
 
+**Upload** exists too: `firebase:upload("/shroom", "shroom.json")`.
+
 `firebase:delete("/example")` deletes the data on the example path. firebase:remove("/example") does the same thing.
 
 `firebase:push("/example", {x=4})` and `firebase:post("/example", {x=4})` post your value/table under a random child key. Try it for yourself if you do not understand what I mean.
