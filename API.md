@@ -1,0 +1,24 @@
+### Encoding / decoding
+1. function Firebase:encode(data)
+2. function Firebase:decode(data)
+
+### Initialisation
+1. function Firebase:init(data)
+2. function Firebase:init_manual(data)
+
+### Put
+1. function Firebase:set(path, data)
+2. function Firebase:put(path, data)
+3. function Firebase:putraw(path, rawstring)
+
+### Post
+1. function Firebase:push(path, data)
+2. function Firebase:post(path, data)
+3. function Firebase:pushraw(path, rawstring)
+
+### Delete
+1. function Firebase:remove(path)
+2. function Firebase:delete(path)
+
+### Get
+1. function Firebase:get(path, do_decoding)
