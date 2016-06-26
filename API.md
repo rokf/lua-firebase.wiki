@@ -22,4 +22,5 @@
 
 ### Get
 1. function Firebase:get(path, do_decoding)
+
 It returns two values. First one is either a table or a string and the second one is a string mentioning the type of the first return value. If do_decoding is `true` then it is a table, else a JSON string.
