@@ -2,9 +2,13 @@
 1. function Firebase:encode(data)
 2. function Firebase:decode(data)
 
+> Shortcuts to `cjson.encode(tab)` and `cjson.decode(json_str)`
+
 ### Initialisation
 1. function Firebase:init(data)
 2. function Firebase:init_manual(data)
+
+> Either `fb:init('name')` or `fb:init_manual('https://name.firebaseio.com/')`
 
 ### Put
 1. function Firebase:set(path, data)
