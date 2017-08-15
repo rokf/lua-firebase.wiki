@@ -1,1 +1,1 @@
-Welcome to the lua-firebase wiki!
+Nothing to see here. Check `README.md`.
